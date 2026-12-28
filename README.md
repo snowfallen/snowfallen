@@ -1,4 +1,4 @@
-<a href="https://bondsoft.pl/en"><img src="assets/banner.png" width="100%" alt="BondSoft. Websites and systems for small companies. Clients click through a working prototype before they pay."></a>
+<a href="https://bondsoft.pl/en"><img src="assets/banner.png" width="100%" alt="BondSoft. Websites and systems built for your company. Clients click through a working prototype before they pay."></a>
 
 <p align="center">
   <a href="https://bondsoft.pl/en/services/online-stores"><img src="assets/stores.png" width="50%" alt="Online stores"></a><a href="https://bondsoft.pl/en/services/crm-systems"><img src="assets/crm.png" width="50%" alt="CRM and own systems"></a><a href="https://bondsoft.pl/en/services/ai-automation"><img src="assets/automation.png" width="50%" alt="AI automation"></a><a href="https://bondsoft.pl/en/services/mobile-apps"><img src="assets/mobile.png" width="50%" alt="Mobile apps"></a>
