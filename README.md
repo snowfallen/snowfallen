@@ -1,25 +1,21 @@
-# Oleksandr Bondarenko
+<a href="https://bondsoft.pl/en"><img src="assets/banner.png" width="100%" alt="BondSoft. Websites and systems for small companies. Clients click through a working prototype before they pay."></a>
 
-I run [BondSoft](https://bondsoft.pl), a software company in Poland. We build websites, online stores, CRM systems and AI automation for small and medium companies. Clients click through a working prototype before they pay.
+<p align="center">
+  <a href="https://bondsoft.pl/en/services/online-stores"><img src="assets/stores.png" width="50%" alt="Online stores"></a><a href="https://bondsoft.pl/en/services/crm-systems"><img src="assets/crm.png" width="50%" alt="CRM and own systems"></a><a href="https://bondsoft.pl/en/services/ai-automation"><img src="assets/automation.png" width="50%" alt="AI automation"></a><a href="https://bondsoft.pl/en/services/mobile-apps"><img src="assets/mobile.png" width="50%" alt="Mobile apps"></a>
+</p>
 
-6+ years in IT, from fintech and healthcare systems to online stores.
+<a href="https://github.com/snowfallen/kumodesk-releases/releases/latest"><img src="assets/kumodesk.png" width="100%" alt="Kumodesk. An infinite board for your windows. Free for macOS, Windows and Linux. Download."></a>
 
-## Kumodesk
+<img src="assets/kumodesk-board.webp" width="100%" alt="Zooming out from one note to the whole Kumodesk board">
 
-An infinite board for your windows. Free, for macOS, Windows and Linux.
+I'm Oleksandr, and I run BondSoft. I've been in IT for over 6 years, from fintech and healthcare systems to online stores. My last system before BondSoft read documents with AI and cut the work from 10 minutes to 30 seconds.
 
-[Download](https://github.com/snowfallen/kumodesk-releases)
-
-## Before BondSoft
-
-Software Engineer at DW Tax, 2024 to 2026. Java microservices, Angular and Kubernetes. A document system with AI-based OCR cut processing time from 10 minutes to 30 seconds.
-
-## What I work with
-
-**Backend:** Java, Spring Boot, PHP, Laravel, Python
-**Frontend:** Vue, Nuxt, Angular, TypeScript
+**Backend:** Java, Spring Boot, PHP, Laravel, Python<br>
+**Frontend:** Vue, Nuxt, Angular, TypeScript<br>
 **Infrastructure:** PostgreSQL, Redis, Docker, Kubernetes, GitHub Actions
 
-## Contact
-
-[bondsoft.pl](https://bondsoft.pl/en) · [LinkedIn](https://www.linkedin.com/in/oleksandr-bondarenko-snowfall/) · office@bondsoft.pl
+<p align="center">
+  <a href="https://bondsoft.pl/en"><img src="assets/site.png" width="32%" alt="bondsoft.pl"></a>
+  <a href="https://www.linkedin.com/in/oleksandr-bondarenko-snowfall/"><img src="assets/linkedin.png" width="32%" alt="LinkedIn"></a>
+  <a href="mailto:office@bondsoft.pl"><img src="assets/mail.png" width="32%" alt="office@bondsoft.pl"></a>
+</p>
